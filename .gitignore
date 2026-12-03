@@ -13,3 +13,6 @@ mybuild.sh
 .DS_Store
 *:Zone.Identifier
 Thumbs.db
+
+# Claude working files (not part of the site)
+Claude outputs/

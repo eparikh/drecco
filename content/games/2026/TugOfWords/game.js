@@ -509,7 +509,7 @@
 
   function render() {
     var p = currentPlayer();
-    document.getElementById('mode-badge').textContent = S.mode === 'simple' ? 'Simple' : 'Advanced';
+    document.getElementById('mode-badge').textContent = S.mode === 'simple' ? 'Letter Grab' : 'Word Tug';
     var shownTurn = Math.min(S.turn + 1, TOTAL_MOVES);
     document.getElementById('progress').textContent =
       (S.mode === 'advanced' ? 'Game ' + (S.gameIndex + 1) + ' of 2  ·  ' : '') +

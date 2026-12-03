@@ -19,7 +19,7 @@ Two players share **one word** and take turns changing it, one letter at a time.
 - Players alternate, **10 moves each**. You may **pass** instead of moving: it uses one of your 10 moves,
   leaves the word unchanged and scores nothing. If you have no legal move, you pass automatically.
 
-## Simple mode (for younger players)
+## Letter Grab: collect your letters
 
 - Your target is a short word, like **CAT**. You want its letters in the shared word, **in any position**.
 - **After each of your moves**, you score **1 point for every one of your target's letters** in the word.
@@ -28,7 +28,7 @@ Two players share **one word** and take turns changing it, one letter at a time.
 - Otherwise, **most points after 10 moves each wins**. If points are tied, whoever has more of their
   letters in the final word wins. Still tied: a draw.
 
-## Advanced mode (for older players)
+## Word Tug: turn the word into yours
 
 - Turn the shared word **into your target word**. Make it your target and you **win right away**.
 - Otherwise, after 10 moves each, whoever's target is **fewer letters away** wins (the fewest changes,
